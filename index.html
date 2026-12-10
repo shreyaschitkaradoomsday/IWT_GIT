@@ -4,17 +4,132 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <style>
+        body{
+            margin: 0;
+            display: flex;
+            height: 100vh;
+            justify-content: center;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            align-items: center;
+            background-color: #b30505;
+        }
+        .cube{
+            position: relative;
+            width: 150px;
+            height: 150px;
+            transform-style: preserve-3d;
+            animation: rotate 5s infinite linear;
+        }
+        .face{
+            position:absolute;
+            width: 150px;
+            height: 150px;
+            background: rgba(255,255,255, 0.1);
+            border: 2px solid #fff;
+            text-align: center;
+            line-height: 150px;
+            font-size: 20px;
+            color:#fff;
+        }
+        .front{transform:translateZ(75px);background: red;}
+        .back{transform: rotateY(180deg) translateZ(75px);background:blue;}
+        .right{transform: rotateY(90deg) translateZ(75px);background:green;}
+        .left{transform: rotateY(-90deg) translateZ(75px);background: yellow;color:#000;}
+        .top{transform: rotateX(90deg) translateZ(75px);background: mediumaquamarine;}
+        .bottom{transform: rotateX(-90deg) translateZ(75px); background: lightsalmon;}
+        @keyframes rotate{
+            from{transform: rotateX(0deg) rotateY(0deg);}
+            to{transform: rotateX(360deg) rotateY(360deg);}
+        }
+    </style>
 </head>
-<body class="p-5">
-    <h2 class="mb-4">Bootstrap Button Example</h2>
-    <button class="btn btn-primary">Primary</button>
-    <button class="btn btn-secondary">Secondary</button>
-    <button class="btn btn-success">Success</button>
-    <button class="btn btn-danger">danger</button>
-    <button class="btn btn-warning">warning</button>
-    <button class="btn btn-info">info</button>
-    <button class="btn btn-light">light</button>
-    <button class="btn btn-dark">dark</button>
+<body>
+    <div class="cube">
+        <div class="face front"> arsh </div>
+         <div class="face back"> satyam </div>
+          <div class="face right"> jatin </div>
+           <div class="face left"> priyanshu </div>
+            <div class="face top"> ridhima </div>
+             <div class="face bottom"> sam </div>
+
+    </div>
 </body>
 </html>
